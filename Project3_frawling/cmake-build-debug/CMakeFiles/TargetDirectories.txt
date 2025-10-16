@@ -1,0 +1,3 @@
+C:/Users/faris/CLionProjects/Project3_frawling/cmake-build-debug/CMakeFiles/Project3_frawling.dir
+C:/Users/faris/CLionProjects/Project3_frawling/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/faris/CLionProjects/Project3_frawling/cmake-build-debug/CMakeFiles/rebuild_cache.dir
